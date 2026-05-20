@@ -1,0 +1,1 @@
+ /Users/douglasbarbosa/Downloads/3669-gerenciamento_getx-main/.dart_tool/flutter_build/145ef893fcaa143918e6d0ea02e09434/native_assets.json: 
